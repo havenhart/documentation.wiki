@@ -35,7 +35,22 @@ While Foes only have Rename and Delete.
 
 ![image](https://user-images.githubusercontent.com/7614876/188351538-525076d8-17e2-4ddb-97bb-8b3eb550daa4.png)
 
+# Step 2: Running an Encounter
+Once all of your Heroes and Foes have been added to their grids, you are ready to run an Encounter!
 
+## Including Extra Jokers
+By default the Action Deck contains two Jokers. You may add two more by checking the "Use 4 Jokers instead of 2" checkbox.
+
+![image](https://user-images.githubusercontent.com/7614876/188353564-1fbc969e-b555-485a-856b-fb6ee8f34de7.png)
+
+## Starting an Encounter
+You must have at least one Hero and one Foe in the grids to be able to start and encounter. Click the "START ENCOUNTER" button to populate the Encounter Tracker with your Heroes and Foes and their dealt cards for round 1.
+
+![image](https://user-images.githubusercontent.com/7614876/188353703-fb9b1459-05de-4d21-b3a7-cbbfb1f04618.png)
+
+<img src="https://user-images.githubusercontent.com/7614876/188353807-0a045608-6af8-497b-aa5a-fb0aa1adb79d.png" height="450"/>
+
+Once an Encounter is started, certain properties for each character will no longer be editable. In order to make changes you will have to end the encounter, make your changes in the grids, then start a new Encounter.
 
 
 
