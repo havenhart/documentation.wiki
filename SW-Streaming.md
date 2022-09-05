@@ -1,5 +1,5 @@
 # Known Issue When the Application is Updated
-Due to using Protected Local Storage, when the application is update the data will become corrupted and you will need to clear your Local Storage data. The exact method of clearing your Local Storage will differ depending on your browser.
+Due to using Protected Local Storage, when the application is update the data will become corrupted and you will need to clear your Local Storage data. The exact method of clearing your Local Storage will differ depending on your browser. Just remember to refresh your browser after clearing the Local Storage.
 
 ![image](https://user-images.githubusercontent.com/7614876/188364747-9bd63ed9-00e7-41a2-b29d-cf1ca8f39f15.png)
  
