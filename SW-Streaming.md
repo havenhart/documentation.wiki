@@ -1,3 +1,8 @@
+# Known Issue When the Application is Updated
+Due to using Protected Local Storage, when the application is update the data will become corrupted and you will need to clear your Local Storage data. The exact method of clearing your Local Storage will differ depending on your browser.
+
+![image](https://user-images.githubusercontent.com/7614876/188364747-9bd63ed9-00e7-41a2-b29d-cf1ca8f39f15.png)
+ 
 # Step 1: Dashboard Setup
 <img src="https://user-images.githubusercontent.com/7614876/188349475-7bbdcc96-7d33-4d39-8ee5-ee1446342377.png" width="800"/>
 
