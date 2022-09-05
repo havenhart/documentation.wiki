@@ -77,7 +77,7 @@ Once the Encounter is complete you can click the "END ENCOUNTER" button. You wil
 # Step 3: Add Browser Sources to OBS Studio
 Follow the below steps in OBS Studio for each Hero to add them to your Scene layout.
 1. Click to add a new Source and create a Group.
-2. Name the Group in a way that links the group to a Hero.
+2. Name the Group in a way that clearing labels the group for a Hero.
 3. Click to add a new Source and create a Browser Source.
 4. Click the Copy Browser Source URL button on the SW Streaming Dashboard for the Hero.
 5. Paste the value into the URL field and click OK
