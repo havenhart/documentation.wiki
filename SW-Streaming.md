@@ -94,7 +94,7 @@ Follow the below steps in OBS Studio for each Hero to add them to your Scene lay
 
 ![image](https://user-images.githubusercontent.com/7614876/188360426-0b434ecb-3870-4c7c-9d7d-6d8937e3270d.png)
 
-5. Paste the value into the URL field and click OK.
+5. Paste the value into the URL field then scroll down to the bottom and check "Refresh browser when scene becomes active". Then Click OK.
 
 ![image](https://user-images.githubusercontent.com/7614876/188360542-4dcd4dd5-264a-45bc-b43b-c55439c194ad.png)
 
@@ -126,6 +126,7 @@ Follow the below steps in OBS Studio for each Hero to add them to your Scene lay
 
 13. Select the Group and resize it to the size that you like for your Scene.
 
-
+## Reactivating timed out Browser Sources
+If left idle for too long the Browser Sources will time out. To quickly reactivate them, switch to a different Scene and back again. This will reactivate the Browser Sources if you checked the box mentioned in step 5 above.
 
 
