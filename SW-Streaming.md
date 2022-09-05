@@ -52,5 +52,16 @@ You must have at least one Hero and one Foe in the grids to be able to start and
 
 Once an Encounter is started, certain properties for each character will no longer be editable. In order to make changes you will have to end the encounter, make your changes in the grids, then start a new Encounter.
 
+## Controlling an Encounter Round
+### Setting the Active Combatant
+The currently active Combatant his highlighted in blue. You can double-click a Combatant to make it active manually.
+You can also move up and down the Encounter Tracker by using the Previous and Next buttons in the lower left of the Tracker.
 
+### Dealing a Card, Selecting a Card, and Going on Hold
+In order to deal an additional card to a Combatant, double click the card with a dotted circle and the + symbol. You can then select the card you want to use by double-clicking on it so that it has a bold outline. You can double-click the selected card to go On Hold which will highlight the card in yellow.
 
+### Starting the Next Round
+Click the Next Round button to deal cards for the next round and select the first Combatant.
+
+## Ending an Encounter
+Once the Encounter is complete you can click the "END ENCOUNTER" button. You will be asked if you want to remove the Foes from the Foe grid. Clicking Yes removes all Foes from the grid before ending the Encounter. Clicking No leaves the Foes in the grid and ends the Encounter. Clicking Cancel cancels the ending of the Encounter.
