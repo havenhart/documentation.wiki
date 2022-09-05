@@ -119,6 +119,7 @@ Follow the below steps in OBS Studio for each Hero to add them to your Scene lay
 
 ![image](https://user-images.githubusercontent.com/7614876/188361268-eb43f440-9b4b-4b13-81e9-48bc021446f3.png)
 
+13. Select the Group and resize it to the size that you like for your Scene.
 
 
 
