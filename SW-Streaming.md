@@ -55,7 +55,9 @@ Once an Encounter is started, certain properties for each character will no long
 ## Controlling an Encounter Round
 ### Setting the Active Combatant
 The currently active Combatant his highlighted in blue. You can double-click a Combatant to make it active manually.
-You can also move up and down the Encounter Tracker by using the Previous and Next buttons in the lower left of the Tracker.
+You can also move up and down the Encounter Tracker by using the Previous and Next buttons in the lower right of the Tracker.
+
+![image](https://user-images.githubusercontent.com/7614876/188357863-b4e9a8ce-35bb-44e3-9e18-f242098145b7.png)
 
 ### Dealing a Card, Selecting a Card, and Going on Hold
 In order to deal an additional card to a Combatant, double click the card with a dotted circle and the + symbol. You can then select the card you want to use by double-clicking on it so that it has a bold outline. You can double-click the selected card to go On Hold which will highlight the card in yellow.
@@ -63,5 +65,14 @@ In order to deal an additional card to a Combatant, double click the card with a
 ### Starting the Next Round
 Click the Next Round button to deal cards for the next round and select the first Combatant.
 
+![image](https://user-images.githubusercontent.com/7614876/188358020-7a808cc5-a985-4595-9033-afb0c3b5a9a9.png)
+
 ## Ending an Encounter
 Once the Encounter is complete you can click the "END ENCOUNTER" button. You will be asked if you want to remove the Foes from the Foe grid. Clicking Yes removes all Foes from the grid before ending the Encounter. Clicking No leaves the Foes in the grid and ends the Encounter. Clicking Cancel cancels the ending of the Encounter.
+
+![image](https://user-images.githubusercontent.com/7614876/188358057-b3e948f0-ffb1-4021-85b0-3a43b6cde7ab.png)
+
+![image](https://user-images.githubusercontent.com/7614876/188358113-efb4a3ed-af04-44bc-a232-694f788090da.png)
+
+
+
