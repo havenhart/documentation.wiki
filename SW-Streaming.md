@@ -44,7 +44,7 @@ By default the Action Deck contains two Jokers. You may add two more by checking
 ![image](https://user-images.githubusercontent.com/7614876/188353564-1fbc969e-b555-485a-856b-fb6ee8f34de7.png)
 
 ## Starting an Encounter
-You must have at least one Hero and one Foe in the grids to be able to start and encounter. Click the "START ENCOUNTER" button to populate the Encounter Tracker with your Heroes and Foes and their dealt cards for round 1.
+You must have at least one Hero and one Foe in the grids to be able to start and encounter. Click the "START ENCOUNTER" button to populate the Encounter Tracker with your Heroes and Foes and their dealt cards for round 1. Starting an Encounter will force all of the Browser Sources to refresh.
 
 ![image](https://user-images.githubusercontent.com/7614876/188353703-fb9b1459-05de-4d21-b3a7-cbbfb1f04618.png)
 
