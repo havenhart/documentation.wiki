@@ -74,5 +74,21 @@ Once the Encounter is complete you can click the "END ENCOUNTER" button. You wil
 
 ![image](https://user-images.githubusercontent.com/7614876/188358113-efb4a3ed-af04-44bc-a232-694f788090da.png)
 
+# Step 3: Add Browser Sources to OBS Studio
+Follow the below steps in OBS Studio for each Hero to add them to your Scene layout.
+1. Click to add a new Source and create a Group.
+2. Name the Group in a way that links the group to a Hero.
+3. Click to add a new Source and create a Browser Source.
+4. Click the Copy Browser Source URL button on the SW Streaming Dashboard for the Hero.
+5. Paste the value into the URL field and click OK
+6. Right-click on the Browser Source and click Filters.
+7. Add an Effect Filter.
+8. Click Chroma Key and then click OK. Then click Close.
+9. Click to add a new Source and create a new Video Capture Device and click OK.
+10. Drag and drop the Browser Source into the Group you created.
+11. Drag and drop the Video Capture Device into the Group under the Browser Source.
+12. Resize the Video Capture Device to fit within the transparent area of the Browser Source.
+
+
 
 
