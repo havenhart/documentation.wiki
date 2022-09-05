@@ -78,16 +78,47 @@ Once the Encounter is complete you can click the "END ENCOUNTER" button. You wil
 Follow the below steps in OBS Studio for each Hero to add them to your Scene layout.
 1. Click to add a new Source and create a Group.
 2. Name the Group in a way that clearing labels the group for a Hero.
-3. Click to add a new Source and create a Browser Source.
-4. Click the Copy Browser Source URL button on the SW Streaming Dashboard for the Hero.
-5. Paste the value into the URL field and click OK
+
+![image](https://user-images.githubusercontent.com/7614876/188360241-49a97873-3e2e-4733-8c46-e8c2208d0233.png)
+
+3. Click the Copy Browser Source URL button on the SW Streaming Dashboard for the Hero.
+
+![image](https://user-images.githubusercontent.com/7614876/188360306-8fc1f711-75a4-46c9-8d1f-c0d40bbe6cce.png)
+
+4. Click to add a new Source and create a Browser Source.
+
+![image](https://user-images.githubusercontent.com/7614876/188360426-0b434ecb-3870-4c7c-9d7d-6d8937e3270d.png)
+
+5. Paste the value into the URL field and click OK.
+
+![image](https://user-images.githubusercontent.com/7614876/188360542-4dcd4dd5-264a-45bc-b43b-c55439c194ad.png)
+
+![image](https://user-images.githubusercontent.com/7614876/188360655-86e8721b-9178-4e28-9f67-da4c7ecf42a8.png)
+
 6. Right-click on the Browser Source and click Filters.
+
+![image](https://user-images.githubusercontent.com/7614876/188360803-3ad0037d-5948-4851-a2a6-bf139cd2479b.png)
+
 7. Add an Effect Filter.
 8. Click Chroma Key and then click OK. Then click Close.
+
+![image](https://user-images.githubusercontent.com/7614876/188360931-12c0e573-d6f2-49df-b776-2197e9ec3016.png)
+
 9. Click to add a new Source and create a new Video Capture Device and click OK.
+
+![image](https://user-images.githubusercontent.com/7614876/188361028-51de1ee6-f781-458e-99b8-b1302aa0b401.png)
+
 10. Drag and drop the Browser Source into the Group you created.
 11. Drag and drop the Video Capture Device into the Group under the Browser Source.
+
+![image](https://user-images.githubusercontent.com/7614876/188361157-b9a040c0-2af6-4b49-b27b-efe1d5665f11.png)
+
+![image](https://user-images.githubusercontent.com/7614876/188361189-a25577cd-c3fd-45b5-bda6-dc7215ee6616.png)
+
 12. Resize the Video Capture Device to fit within the transparent area of the Browser Source.
+
+![image](https://user-images.githubusercontent.com/7614876/188361268-eb43f440-9b4b-4b13-81e9-48bc021446f3.png)
+
 
 
 
